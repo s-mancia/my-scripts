@@ -1,0 +1,7 @@
+# Keeping "test/2/c"
+rm -f "test/2/d"
+rm -f "test/2/a"
+rm -f "test/2/b"
+# Keeping "test/2/e"
+rm -f "test/2/f"
+rm -f "test/2/g"
