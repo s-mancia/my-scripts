@@ -24,7 +24,7 @@ REMOVALSTRATEGY="RM"
 SELECTIONSTRATEGY="SHORTESTPATH"
 UNSAFE=0
 #DIGEST=sha1sum
-DIGEST=md5sum
+DIGEST=sha256sum
 
 while getopts "vhds:r:U" opt; do
   case $opt in
